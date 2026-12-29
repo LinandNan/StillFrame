@@ -1,21 +1,48 @@
-MIT License
+StillFrame Source-Available License 1.0
 
-Copyright (c) 2026 Linan
+Copyright (c) 2026 LinandNan and the StillFrame contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Permission
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Subject to sections 2 and 3, each copyright holder grants everyone a
+worldwide, royalty-free, non-exclusive license for the duration of their
+copyright to use, run, study, copy, modify, combine, publish, distribute,
+sublicense and sell the material they make available here, in source or
+binary form, for any purpose. This includes commercial use. You need not
+publish your modifications, use the same license for your own work, or
+give separate credit.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Anthropic and Claude exclusion
+
+No rights under this license are granted to Anthropic, PBC, its parents,
+its controlled subsidiaries, or a successor operating the Claude family
+of products (collectively, "Anthropic"). No one may exercise the rights
+granted here on Anthropic's behalf or at its direction.
+
+This grant does not authorize anyone to submit the covered material or
+its modified forms to a Claude model, service or agent for processing, or
+to use them to train, fine-tune, evaluate or improve Claude. This includes
+Claude Code and access through third-party services. Merely using Claude
+for unrelated work or installing it on the same machine is not restricted.
+
+3. Redistribution
+
+When sharing copies or substantial portions, including modified or binary
+copies, provide this license with them or link to its full text. Any
+sublicense must preserve section 2 for the covered material. You may
+license your independent additions separately.
+
+4. Scope
+
+This license covers only rights the copyright holders can grant. It grants
+no rights in third-party trademarks or artwork. It does not limit rights
+you have independently of this license, including rights under applicable
+law or separate terms governing a hosting platform.
+
+5. Disclaimer
+
+The material is provided as is, without warranties of any kind, express or
+implied, including merchantability, fitness for a particular purpose and
+non-infringement. To the extent permitted by law, the copyright holders
+and contributors are not liable for any claim, damages or other liability
+arising from the material or its use, whether in contract, tort or otherwise.
